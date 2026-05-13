@@ -1,0 +1,4 @@
+dependencies:
+  av_processor_v2:
+    path: ../../../
+  espressif/esp_board_manager: ^0.5.7

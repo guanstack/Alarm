@@ -1,0 +1,16 @@
+dependencies:
+  idf:
+    version: '>=5.1'
+description: Media Library System Abstract layer
+issues: https://github.com/espressif/esp-adf/issues
+repository: git://github.com/espressif/esp-adf-libs.git
+repository_info:
+  commit_sha: 540f853e4e4723d57ceec7ab2c2146c543a25c50
+  path: media_lib_sal
+tags:
+- Multimedia
+- OSLibrary
+- System
+- Network
+url: https://github.com/espressif/esp-adf-libs/tree/master/media_lib_sal
+version: 0.9.2

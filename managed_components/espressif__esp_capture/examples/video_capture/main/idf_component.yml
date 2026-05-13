@@ -1,0 +1,18 @@
+dependencies:
+  espressif/esp_audio_codec:
+    version: ~2.4
+  espressif/esp_board_manager:
+    version: '*'
+  espressif/esp_capture: {}
+  espressif/esp_video:
+    rules:
+    - if: target in [esp32p4]
+    version: ^2.0
+  espressif/esp_video_codec:
+    version: ~0.5
+  espressif/gmf_audio:
+    version: ~0.8
+  espressif/gmf_core:
+    version: ~0.8
+  espressif/gmf_video:
+    version: ~0.8

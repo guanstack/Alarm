@@ -1,0 +1,22 @@
+[
+    {"emote": "happy",       "src": "neutral.eaf",   "loop": true,  "fps": 20},
+    {"emote": "laughing",    "src": "neutral.eaf",   "loop": true,  "fps": 20},
+    {"emote": "funny",       "src": "neutral.eaf",   "loop": true,  "fps": 20},
+    {"emote": "loving",      "src": "neutral.eaf",   "loop": true,  "fps": 20},
+    {"emote": "embarrassed", "src": "neutral.eaf",   "loop": true,  "fps": 20},
+    {"emote": "confident",   "src": "neutral.eaf",   "loop": true,  "fps": 20},
+    {"emote": "delicious",   "src": "neutral.eaf",   "loop": true,  "fps": 20},
+    {"emote": "sad",         "src": "neutral.eaf",   "loop": true,  "fps": 20},
+    {"emote": "crying",      "src": "neutral.eaf",   "loop": true,  "fps": 20},
+    {"emote": "sleepy",      "src": "neutral.eaf",   "loop": true,  "fps": 20},
+    {"emote": "silly",       "src": "neutral.eaf",   "loop": true,  "fps": 20},
+    {"emote": "angry",       "src": "neutral.eaf",   "loop": true,  "fps": 20},
+    {"emote": "surprised",   "src": "neutral.eaf",   "loop": true,  "fps": 20},
+    {"emote": "shocked",     "src": "neutral.eaf",   "loop": true,  "fps": 20},
+    {"emote": "thinking",    "src": "neutral.eaf",   "loop": true,  "fps": 20},
+    {"emote": "winking",     "src": "neutral.eaf",   "loop": true,  "fps": 20},
+    {"emote": "relaxed",     "src": "neutral.eaf",   "loop": true,  "fps": 20},
+    {"emote": "confused",    "src": "neutral.eaf",   "loop": true,  "fps": 20},
+    {"emote": "neutral",     "src": "neutral.eaf",   "loop": true,  "fps": 20},
+    {"emote": "idle",        "src": "neutral.eaf",   "loop": true,  "fps": 20}
+]
